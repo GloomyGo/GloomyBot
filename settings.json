@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "gloomyraj-6xB4.aternos.me",
+    "ip": "gloomyraj-6xB4.aternos.me:37724",
     "port": 37724,
     "version": "1.21.1"
   },
