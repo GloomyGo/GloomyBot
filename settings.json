@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "Technoblade",
-    "password": "",
+    "username": "GloomyBot",
+    "password": "rajraj20",
     "type": "offline"
   },
   "server": {
-    "ip": "slobos13.aternos.me",
-    "port": 29195,
+    "ip": "gloomyraj-6xB4.aternos.me",
+    "port": 37724,
     "version": "1.21.1"
   },
   "position": {
